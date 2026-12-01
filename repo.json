@@ -1,0 +1,56 @@
+{
+  "repo": "Panasonic-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Panasonic Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Panasonic Laptop (5 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "panasonic"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Panasonic/CFLV9 CFSV9",
+      "slug": "panasonic-cflv9-cfsv9-efi",
+      "title_en": "Panasonic CFLV9 CFSV9",
+      "folder": "Panasonic-CFLV9-CFSV9",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Panasonic/CFSV7 CFLV7",
+      "slug": "panasonic-cfsv7-cflv7-efi",
+      "title_en": "Panasonic CFSV7 CFLV7",
+      "folder": "Panasonic-CFSV7-CFLV7",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Panasonic/CFSV8 CFLV8",
+      "slug": "panasonic-cfsv8-cflv8-efi",
+      "title_en": "Panasonic CFSV8 CFLV8",
+      "folder": "Panasonic-CFSV8-CFLV8",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Panasonic/CFSX4 CFNX4",
+      "slug": "panasonic-cfsx4-cfnx4-efi",
+      "title_en": "Panasonic CFSX4 CFNX4",
+      "folder": "Panasonic-CFSX4-CFNX4",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Panasonic/CFSZ6",
+      "slug": "panasonic-cfsz6-efi",
+      "title_en": "Panasonic CFSZ6",
+      "folder": "Panasonic-CFSZ6",
+      "version": "1.0.8"
+    }
+  ]
+}

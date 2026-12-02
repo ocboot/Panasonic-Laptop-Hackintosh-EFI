@@ -17,11 +17,11 @@
 
 ## Supported Models
 
-- **Panasonic CFLV9 CFSV9** — [EFI Download](https://github.com/ocboot/Panasonic-Laptop-Hackintosh-EFI/releases/download/latest/Panasonic-CFLV9-CFSV9-EFI.7z) · [Details](https://ocboot.com/panasonic-cflv9-cfsv9-efi/)
-- **Panasonic CFSV7 CFLV7** — [EFI Download](https://github.com/ocboot/Panasonic-Laptop-Hackintosh-EFI/releases/download/latest/Panasonic-CFSV7-CFLV7-EFI.7z) · [Details](https://ocboot.com/panasonic-cfsv7-cflv7-efi/)
-- **Panasonic CFSV8 CFLV8** — [EFI Download](https://github.com/ocboot/Panasonic-Laptop-Hackintosh-EFI/releases/download/latest/Panasonic-CFSV8-CFLV8-EFI.7z) · [Details](https://ocboot.com/panasonic-cfsv8-cflv8-efi/)
-- **Panasonic CFSX4 CFNX4** — [EFI Download](https://github.com/ocboot/Panasonic-Laptop-Hackintosh-EFI/releases/download/latest/Panasonic-CFSX4-CFNX4-EFI.7z) · [Details](https://ocboot.com/panasonic-cfsx4-cfnx4-efi/)
-- **Panasonic CFSZ6** — [EFI Download](https://github.com/ocboot/Panasonic-Laptop-Hackintosh-EFI/releases/download/latest/Panasonic-CFSZ6-EFI.7z) · [Details](https://ocboot.com/panasonic-cfsz6-efi/)
+- **Panasonic CFLV9 CFSV9** — [EFI Download](https://github.com/ocboot/Panasonic-Laptop-Hackintosh-EFI/releases/download/latest/Panasonic-CFLV9-CFSV9-EFI.7z) · [Details](https://ocboot.com/panasonic-cflv9-cfsv9-hackintosh-efi/)
+- **Panasonic CFSV7 CFLV7** — [EFI Download](https://github.com/ocboot/Panasonic-Laptop-Hackintosh-EFI/releases/download/latest/Panasonic-CFSV7-CFLV7-EFI.7z) · [Details](https://ocboot.com/panasonic-cfsv7-cflv7-hackintosh-efi/)
+- **Panasonic CFSV8 CFLV8** — [EFI Download](https://github.com/ocboot/Panasonic-Laptop-Hackintosh-EFI/releases/download/latest/Panasonic-CFSV8-CFLV8-EFI.7z) · [Details](https://ocboot.com/panasonic-cfsv8-cflv8-hackintosh-efi/)
+- **Panasonic CFSX4 CFNX4** — [EFI Download](https://github.com/ocboot/Panasonic-Laptop-Hackintosh-EFI/releases/download/latest/Panasonic-CFSX4-CFNX4-EFI.7z) · [Details](https://ocboot.com/panasonic-cfsx4-cfnx4-hackintosh-efi/)
+- **Panasonic CFSZ6** — [EFI Download](https://github.com/ocboot/Panasonic-Laptop-Hackintosh-EFI/releases/download/latest/Panasonic-CFSZ6-EFI.7z) · [Details](https://ocboot.com/panasonic-cfsz6-hackintosh-efi/)
 
 ## Installation Guide
 
